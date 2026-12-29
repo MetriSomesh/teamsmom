@@ -1,0 +1,17 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Local user configuration & personal meeting recordings
+config.json
+meetings/
+sample_meetings/
+sample_meeting.txt
+
+# Editor / OS
+.DS_Store
+Thumbs.db

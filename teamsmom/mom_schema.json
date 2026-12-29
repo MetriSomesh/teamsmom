@@ -1,0 +1,131 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "summary",
+    "languages_detected",
+    "participants",
+    "assigned_to_me",
+    "action_items",
+    "decisions",
+    "open_questions",
+    "risks_and_blockers",
+    "topic_notes"
+  ],
+  "properties": {
+    "title": { "type": "string" },
+    "summary": { "type": "string" },
+    "languages_detected": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "participants": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "transcript": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["timestamp", "speaker", "language", "text"],
+        "properties": {
+          "timestamp": { "type": "string" },
+          "speaker": { "type": "string" },
+          "language": { "type": "string" },
+          "text": { "type": "string" }
+        }
+      }
+    },
+    "assigned_to_me": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["task", "due_date", "priority", "context", "timestamp", "source_quote"],
+        "properties": {
+          "task": { "type": "string" },
+          "due_date": { "type": "string" },
+          "priority": { "type": "string", "enum": ["high", "medium", "low"] },
+          "context": { "type": "string" },
+          "timestamp": { "type": "string" },
+          "source_quote": { "type": "string" }
+        }
+      }
+    },
+    "action_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "task", "owner", "due_date", "priority", "status", "is_mine", "timestamp", "source_quote"],
+        "properties": {
+          "id": { "type": "string" },
+          "task": { "type": "string" },
+          "owner": { "type": "string" },
+          "due_date": { "type": "string" },
+          "priority": { "type": "string", "enum": ["high", "medium", "low"] },
+          "status": { "type": "string", "enum": ["open", "in progress", "blocked", "done"] },
+          "is_mine": { "type": "boolean" },
+          "timestamp": { "type": "string" },
+          "source_quote": { "type": "string" }
+        }
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["decision", "rationale", "owner", "timestamp"],
+        "properties": {
+          "decision": { "type": "string" },
+          "rationale": { "type": "string" },
+          "owner": { "type": "string" },
+          "timestamp": { "type": "string" }
+        }
+      }
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["question", "asked_by", "timestamp"],
+        "properties": {
+          "question": { "type": "string" },
+          "asked_by": { "type": "string" },
+          "timestamp": { "type": "string" }
+        }
+      }
+    },
+    "risks_and_blockers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["item", "impact", "mitigation", "timestamp"],
+        "properties": {
+          "item": { "type": "string" },
+          "impact": { "type": "string" },
+          "mitigation": { "type": "string" },
+          "timestamp": { "type": "string" }
+        }
+      }
+    },
+    "topic_notes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["topic", "summary", "timestamp"],
+        "properties": {
+          "topic": { "type": "string" },
+          "summary": { "type": "string" },
+          "timestamp": { "type": "string" }
+        }
+      }
+    }
+  }
+}

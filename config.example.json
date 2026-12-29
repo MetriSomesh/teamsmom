@@ -1,0 +1,22 @@
+{
+  "user_name": "",
+  "user_aliases": [],
+  "glossary": [],
+  "output_dir": "./meetings",
+  "agy_path": "",
+  "model_preference": "latest",
+  "effort": "medium",
+  "transcription_mode": "antigravity",
+  "whisper_model": "small",
+  "whisper_device": "cpu",
+  "whisper_compute_type": "int8",
+  "language_mode": "auto",
+  "chunk_seconds": 5.0,
+  "silence_rms_threshold": 0.008,
+  "mic_device_index": null,
+  "loopback_device_index": null,
+  "auto_open_html": true,
+  "keep_audio_mp3": true,
+  "cleanup_raw_wav": true,
+  "teams_watch": true
+}

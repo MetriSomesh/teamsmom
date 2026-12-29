@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "teamsmom"
+version = "0.1.0"
+description = "Live Microsoft Teams meeting listener bridged to signed-in Antigravity CLI with interactive editorial HTML MoM output."
+requires-python = ">=3.10"
+dependencies = [
+    "textual>=0.85",
+    "rich>=13.7",
+    "pyaudiowpatch>=0.2.12",
+    "faster-whisper>=1.0",
+    "numpy>=1.24",
+]
+
+[project.scripts]
+teamsmom = "teamsmom.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["teamsmom*"]
