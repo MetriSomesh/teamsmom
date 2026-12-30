@@ -55,7 +55,7 @@ Mic (YOU) + WASAPI Loopback (TEAMS)
 
 ## Setup on Any Windows Machine
 
-Windows 10 or 11 is required for live dual channel capture because system audio capture uses **WASAPI loopback**. On macOS or Linux, live loopback is not supported, though `--from-transcript` works anywhere Python runs.
+Windows 10 or 11 is required for the root build because system audio capture uses **WASAPI loopback**. For **Apple Silicon macOS (MacBook Air M2, 16 GB)**, use the dedicated [`macos/`](macos/README.md) port (`sounddevice` + BlackHole 2ch + native `osascript` notifications). On Linux, live loopback is not built in, though `--from-transcript` works anywhere Python runs.
 
 ### 1. Prerequisites
 
